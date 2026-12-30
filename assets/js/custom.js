@@ -550,3 +550,6 @@ $(window).on('load', function () {
   $("body").addClass("page-loaded");
   console.log("loaded")
 });
+/* lock page scroll while the quote popup is open */
+$(document).on('click', '.newsbox', function () { $('body').addClass('quote-open'); });
+$(document).on('click', '.latterbox-cross-btn', function () { $('body').removeClass('quote-open'); });

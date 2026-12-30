@@ -23,6 +23,7 @@
   <link rel="stylesheet" href="assets/css/responsive.css">
   <!-- color -->
   <link rel="stylesheet" href="assets/css/color.css">
+  <link rel="stylesheet" href="assets/css/mobile.css">
 
   <script>(function (w, d, s, l, i) {
       w[l] = w[l] || []; w[l].push({
@@ -166,6 +167,76 @@
       flex: 0 0 auto;
       width: 32%;
     }
+  }
+
+  /* Compact enquiry form */
+  .section-contact form.contact-form label {
+    padding-bottom: 12px;
+    font-size: 14px;
+  }
+
+  .section-contact form.contact-form input {
+    height: 44px;
+    padding-left: 20px;
+    margin-bottom: 14px;
+    font-size: 14px;
+  }
+
+  .section-contact form.contact-form textarea {
+    height: 80px;
+    padding: 12px 20px;
+    margin-bottom: 14px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+
+  /* Narrower form on desktop, kept centred beside the contact cards */
+  @media (min-width: 992px) {
+    .section-contact .row {
+      justify-content: center;
+    }
+
+    .section-contact .col-custom-1 {
+      width: 50%;
+    }
+
+    .section-contact .col-custom-2 {
+      width: 34%;
+    }
+  }
+
+  /* Compact contact cards */
+  .section-contact .contact-info.contact-information {
+    padding: 16px 20px !important;
+    margin-bottom: 14px;
+    border-radius: 18px;
+  }
+
+  .section-contact .contact-info.contact-information i {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 8px;
+  }
+
+  .section-contact .contact-info svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .section-contact .contact-info h4 {
+    font-size: 15px;
+    line-height: 20px;
+    margin-bottom: 4px;
+  }
+
+  .section-contact .contact-info p {
+    font-size: 13px;
+    line-height: 20px;
+    margin-bottom: 0;
+  }
+
+  .section-contact .main-contact {
+    gap: 10px !important;
   }
 </style>
 
